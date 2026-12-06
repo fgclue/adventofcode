@@ -31,7 +31,7 @@ This repo has the format:
 
 No AI was used in the making of any of the solutions.
 
-## Completed puzzles
+## Completed puzzles (0*/548*)
 
 - [ ] 2015
   - [ ] 1
