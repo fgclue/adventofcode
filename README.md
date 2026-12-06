@@ -1,0 +1,869 @@
+# fgclue's Advent of Code Solutions
+
+This repo contains all of my [Advent of Code](https://adventofcode.com) solutions, which is an advent calendar of small programming puzzles created by Eric Wastl.
+
+This repo has the format:
+
+- `year/day/`
+  - `testX.txt` - the examples contained in the puzzle text, for example:
+    > For example, suppose the attached document contained the following rotations:
+    >
+    > ```txt
+    > L68
+    > L30
+    > R48
+    > L5
+    > R60
+    > L55
+    > L1
+    > L99
+    > R14
+    > L82
+    > ```
+    >
+    > Following these rotations would cause the dial to move as follows:
+    >
+    > [_from Year 2025, day 1_](https://adventofcode.com/2025/day/1)
+  - `input.txt` - Not included but every puzzle solution expects this to be your inputs
+  - `notes.md` - Notes about the puzzle
+  - `part1` - Part 1 source code
+  - `part2` - Part 2 source code
+
+No AI was used in the making of any of the solutions.
+
+## Completed puzzles
+
+- [ ] 2015
+  - [ ] 1
+    - [ ] Part 1
+    - [ ] Part 2
+  - [ ] 2
+    - [ ] Part 1
+    - [ ] Part 2
+  - [ ] 3
+    - [ ] Part 1
+    - [ ] Part 2
+  - [ ] 4
+    - [ ] Part 1
+    - [ ] Part 2
+  - [ ] 5
+    - [ ] Part 1
+    - [ ] Part 2
+  - [ ] 6
+    - [ ] Part 1
+    - [ ] Part 2
+  - [ ] 7
+    - [ ] Part 1
+    - [ ] Part 2
+  - [ ] 8
+    - [ ] Part 1
+    - [ ] Part 2
+  - [ ] 9
+    - [ ] Part 1
+    - [ ] Part 2
+  - [ ] 10
+    - [ ] Part 1
+    - [ ] Part 2
+  - [ ] 11
+    - [ ] Part 1
+    - [ ] Part 2
+  - [ ] 12
+    - [ ] Part 1
+    - [ ] Part 2
+  - [ ] 13
+    - [ ] Part 1
+    - [ ] Part 2
+  - [ ] 14
+    - [ ] Part 1
+    - [ ] Part 2
+  - [ ] 15
+    - [ ] Part 1
+    - [ ] Part 2
+  - [ ] 16
+    - [ ] Part 1
+    - [ ] Part 2
+  - [ ] 17
+    - [ ] Part 1
+    - [ ] Part 2
+  - [ ] 18
+    - [ ] Part 1
+    - [ ] Part 2
+  - [ ] 19
+    - [ ] Part 1
+    - [ ] Part 2
+  - [ ] 20
+    - [ ] Part 1
+    - [ ] Part 2
+  - [ ] 21
+    - [ ] Part 1
+    - [ ] Part 2
+  - [ ] 22
+    - [ ] Part 1
+    - [ ] Part 2
+  - [ ] 23
+    - [ ] Part 1
+    - [ ] Part 2
+  - [ ] 24
+    - [ ] Part 1
+    - [ ] Part 2
+  - [ ] 25
+    - [ ] Part 1
+    - [ ] Part 2
+- [ ] 2016
+  - [ ] 1
+    - [ ] Part 1
+    - [ ] Part 2
+  - [ ] 2
+    - [ ] Part 1
+    - [ ] Part 2
+  - [ ] 3
+    - [ ] Part 1
+    - [ ] Part 2
+  - [ ] 4
+    - [ ] Part 1
+    - [ ] Part 2
+  - [ ] 5
+    - [ ] Part 1
+    - [ ] Part 2
+  - [ ] 6
+    - [ ] Part 1
+    - [ ] Part 2
+  - [ ] 7
+    - [ ] Part 1
+    - [ ] Part 2
+  - [ ] 8
+    - [ ] Part 1
+    - [ ] Part 2
+  - [ ] 9
+    - [ ] Part 1
+    - [ ] Part 2
+  - [ ] 10
+    - [ ] Part 1
+    - [ ] Part 2
+  - [ ] 11
+    - [ ] Part 1
+    - [ ] Part 2
+  - [ ] 12
+    - [ ] Part 1
+    - [ ] Part 2
+  - [ ] 13
+    - [ ] Part 1
+    - [ ] Part 2
+  - [ ] 14
+    - [ ] Part 1
+    - [ ] Part 2
+  - [ ] 15
+    - [ ] Part 1
+    - [ ] Part 2
+  - [ ] 16
+    - [ ] Part 1
+    - [ ] Part 2
+  - [ ] 17
+    - [ ] Part 1
+    - [ ] Part 2
+  - [ ] 18
+    - [ ] Part 1
+    - [ ] Part 2
+  - [ ] 19
+    - [ ] Part 1
+    - [ ] Part 2
+  - [ ] 20
+    - [ ] Part 1
+    - [ ] Part 2
+  - [ ] 21
+    - [ ] Part 1
+    - [ ] Part 2
+  - [ ] 22
+    - [ ] Part 1
+    - [ ] Part 2
+  - [ ] 23
+    - [ ] Part 1
+    - [ ] Part 2
+  - [ ] 24
+    - [ ] Part 1
+    - [ ] Part 2
+  - [ ] 25
+    - [ ] Part 1
+    - [ ] Part 2
+- [ ] 2017
+  - [ ] 1
+    - [ ] Part 1
+    - [ ] Part 2
+  - [ ] 2
+    - [ ] Part 1
+    - [ ] Part 2
+  - [ ] 3
+    - [ ] Part 1
+    - [ ] Part 2
+  - [ ] 4
+    - [ ] Part 1
+    - [ ] Part 2
+  - [ ] 5
+    - [ ] Part 1
+    - [ ] Part 2
+  - [ ] 6
+    - [ ] Part 1
+    - [ ] Part 2
+  - [ ] 7
+    - [ ] Part 1
+    - [ ] Part 2
+  - [ ] 8
+    - [ ] Part 1
+    - [ ] Part 2
+  - [ ] 9
+    - [ ] Part 1
+    - [ ] Part 2
+  - [ ] 10
+    - [ ] Part 1
+    - [ ] Part 2
+  - [ ] 11
+    - [ ] Part 1
+    - [ ] Part 2
+  - [ ] 12
+    - [ ] Part 1
+    - [ ] Part 2
+  - [ ] 13
+    - [ ] Part 1
+    - [ ] Part 2
+  - [ ] 14
+    - [ ] Part 1
+    - [ ] Part 2
+  - [ ] 15
+    - [ ] Part 1
+    - [ ] Part 2
+  - [ ] 16
+    - [ ] Part 1
+    - [ ] Part 2
+  - [ ] 17
+    - [ ] Part 1
+    - [ ] Part 2
+  - [ ] 18
+    - [ ] Part 1
+    - [ ] Part 2
+  - [ ] 19
+    - [ ] Part 1
+    - [ ] Part 2
+  - [ ] 20
+    - [ ] Part 1
+    - [ ] Part 2
+  - [ ] 21
+    - [ ] Part 1
+    - [ ] Part 2
+  - [ ] 22
+    - [ ] Part 1
+    - [ ] Part 2
+  - [ ] 23
+    - [ ] Part 1
+    - [ ] Part 2
+  - [ ] 24
+    - [ ] Part 1
+    - [ ] Part 2
+  - [ ] 25
+    - [ ] Part 1
+    - [ ] Part 2
+- [ ] 2018
+  - [ ] 1
+    - [ ] Part 1
+    - [ ] Part 2
+  - [ ] 2
+    - [ ] Part 1
+    - [ ] Part 2
+  - [ ] 3
+    - [ ] Part 1
+    - [ ] Part 2
+  - [ ] 4
+    - [ ] Part 1
+    - [ ] Part 2
+  - [ ] 5
+    - [ ] Part 1
+    - [ ] Part 2
+  - [ ] 6
+    - [ ] Part 1
+    - [ ] Part 2
+  - [ ] 7
+    - [ ] Part 1
+    - [ ] Part 2
+  - [ ] 8
+    - [ ] Part 1
+    - [ ] Part 2
+  - [ ] 9
+    - [ ] Part 1
+    - [ ] Part 2
+  - [ ] 10
+    - [ ] Part 1
+    - [ ] Part 2
+  - [ ] 11
+    - [ ] Part 1
+    - [ ] Part 2
+  - [ ] 12
+    - [ ] Part 1
+    - [ ] Part 2
+  - [ ] 13
+    - [ ] Part 1
+    - [ ] Part 2
+  - [ ] 14
+    - [ ] Part 1
+    - [ ] Part 2
+  - [ ] 15
+    - [ ] Part 1
+    - [ ] Part 2
+  - [ ] 16
+    - [ ] Part 1
+    - [ ] Part 2
+  - [ ] 17
+    - [ ] Part 1
+    - [ ] Part 2
+  - [ ] 18
+    - [ ] Part 1
+    - [ ] Part 2
+  - [ ] 19
+    - [ ] Part 1
+    - [ ] Part 2
+  - [ ] 20
+    - [ ] Part 1
+    - [ ] Part 2
+  - [ ] 21
+    - [ ] Part 1
+    - [ ] Part 2
+  - [ ] 22
+    - [ ] Part 1
+    - [ ] Part 2
+  - [ ] 23
+    - [ ] Part 1
+    - [ ] Part 2
+  - [ ] 24
+    - [ ] Part 1
+    - [ ] Part 2
+  - [ ] 25
+    - [ ] Part 1
+    - [ ] Part 2
+- [ ] 2019
+  - [ ] 1
+    - [ ] Part 1
+    - [ ] Part 2
+  - [ ] 2
+    - [ ] Part 1
+    - [ ] Part 2
+  - [ ] 3
+    - [ ] Part 1
+    - [ ] Part 2
+  - [ ] 4
+    - [ ] Part 1
+    - [ ] Part 2
+  - [ ] 5
+    - [ ] Part 1
+    - [ ] Part 2
+  - [ ] 6
+    - [ ] Part 1
+    - [ ] Part 2
+  - [ ] 7
+    - [ ] Part 1
+    - [ ] Part 2
+  - [ ] 8
+    - [ ] Part 1
+    - [ ] Part 2
+  - [ ] 9
+    - [ ] Part 1
+    - [ ] Part 2
+  - [ ] 10
+    - [ ] Part 1
+    - [ ] Part 2
+  - [ ] 11
+    - [ ] Part 1
+    - [ ] Part 2
+  - [ ] 12
+    - [ ] Part 1
+    - [ ] Part 2
+  - [ ] 13
+    - [ ] Part 1
+    - [ ] Part 2
+  - [ ] 14
+    - [ ] Part 1
+    - [ ] Part 2
+  - [ ] 15
+    - [ ] Part 1
+    - [ ] Part 2
+  - [ ] 16
+    - [ ] Part 1
+    - [ ] Part 2
+  - [ ] 17
+    - [ ] Part 1
+    - [ ] Part 2
+  - [ ] 18
+    - [ ] Part 1
+    - [ ] Part 2
+  - [ ] 19
+    - [ ] Part 1
+    - [ ] Part 2
+  - [ ] 20
+    - [ ] Part 1
+    - [ ] Part 2
+  - [ ] 21
+    - [ ] Part 1
+    - [ ] Part 2
+  - [ ] 22
+    - [ ] Part 1
+    - [ ] Part 2
+  - [ ] 23
+    - [ ] Part 1
+    - [ ] Part 2
+  - [ ] 24
+    - [ ] Part 1
+    - [ ] Part 2
+  - [ ] 25
+    - [ ] Part 1
+    - [ ] Part 2
+- [ ] 2020
+  - [ ] 1
+    - [ ] Part 1
+    - [ ] Part 2
+  - [ ] 2
+    - [ ] Part 1
+    - [ ] Part 2
+  - [ ] 3
+    - [ ] Part 1
+    - [ ] Part 2
+  - [ ] 4
+    - [ ] Part 1
+    - [ ] Part 2
+  - [ ] 5
+    - [ ] Part 1
+    - [ ] Part 2
+  - [ ] 6
+    - [ ] Part 1
+    - [ ] Part 2
+  - [ ] 7
+    - [ ] Part 1
+    - [ ] Part 2
+  - [ ] 8
+    - [ ] Part 1
+    - [ ] Part 2
+  - [ ] 9
+    - [ ] Part 1
+    - [ ] Part 2
+  - [ ] 10
+    - [ ] Part 1
+    - [ ] Part 2
+  - [ ] 11
+    - [ ] Part 1
+    - [ ] Part 2
+  - [ ] 12
+    - [ ] Part 1
+    - [ ] Part 2
+  - [ ] 13
+    - [ ] Part 1
+    - [ ] Part 2
+  - [ ] 14
+    - [ ] Part 1
+    - [ ] Part 2
+  - [ ] 15
+    - [ ] Part 1
+    - [ ] Part 2
+  - [ ] 16
+    - [ ] Part 1
+    - [ ] Part 2
+  - [ ] 17
+    - [ ] Part 1
+    - [ ] Part 2
+  - [ ] 18
+    - [ ] Part 1
+    - [ ] Part 2
+  - [ ] 19
+    - [ ] Part 1
+    - [ ] Part 2
+  - [ ] 20
+    - [ ] Part 1
+    - [ ] Part 2
+  - [ ] 21
+    - [ ] Part 1
+    - [ ] Part 2
+  - [ ] 22
+    - [ ] Part 1
+    - [ ] Part 2
+  - [ ] 23
+    - [ ] Part 1
+    - [ ] Part 2
+  - [ ] 24
+    - [ ] Part 1
+    - [ ] Part 2
+  - [ ] 25
+    - [ ] Part 1
+    - [ ] Part 2
+- [ ] 2021
+  - [ ] 1
+    - [ ] Part 1
+    - [ ] Part 2
+  - [ ] 2
+    - [ ] Part 1
+    - [ ] Part 2
+  - [ ] 3
+    - [ ] Part 1
+    - [ ] Part 2
+  - [ ] 4
+    - [ ] Part 1
+    - [ ] Part 2
+  - [ ] 5
+    - [ ] Part 1
+    - [ ] Part 2
+  - [ ] 6
+    - [ ] Part 1
+    - [ ] Part 2
+  - [ ] 7
+    - [ ] Part 1
+    - [ ] Part 2
+  - [ ] 8
+    - [ ] Part 1
+    - [ ] Part 2
+  - [ ] 9
+    - [ ] Part 1
+    - [ ] Part 2
+  - [ ] 10
+    - [ ] Part 1
+    - [ ] Part 2
+  - [ ] 11
+    - [ ] Part 1
+    - [ ] Part 2
+  - [ ] 12
+    - [ ] Part 1
+    - [ ] Part 2
+  - [ ] 13
+    - [ ] Part 1
+    - [ ] Part 2
+  - [ ] 14
+    - [ ] Part 1
+    - [ ] Part 2
+  - [ ] 15
+    - [ ] Part 1
+    - [ ] Part 2
+  - [ ] 16
+    - [ ] Part 1
+    - [ ] Part 2
+  - [ ] 17
+    - [ ] Part 1
+    - [ ] Part 2
+  - [ ] 18
+    - [ ] Part 1
+    - [ ] Part 2
+  - [ ] 19
+    - [ ] Part 1
+    - [ ] Part 2
+  - [ ] 20
+    - [ ] Part 1
+    - [ ] Part 2
+  - [ ] 21
+    - [ ] Part 1
+    - [ ] Part 2
+  - [ ] 22
+    - [ ] Part 1
+    - [ ] Part 2
+  - [ ] 23
+    - [ ] Part 1
+    - [ ] Part 2
+  - [ ] 24
+    - [ ] Part 1
+    - [ ] Part 2
+  - [ ] 25
+    - [ ] Part 1
+    - [ ] Part 2
+- [ ] 2022
+  - [ ] 1
+    - [ ] Part 1
+    - [ ] Part 2
+  - [ ] 2
+    - [ ] Part 1
+    - [ ] Part 2
+  - [ ] 3
+    - [ ] Part 1
+    - [ ] Part 2
+  - [ ] 4
+    - [ ] Part 1
+    - [ ] Part 2
+  - [ ] 5
+    - [ ] Part 1
+    - [ ] Part 2
+  - [ ] 6
+    - [ ] Part 1
+    - [ ] Part 2
+  - [ ] 7
+    - [ ] Part 1
+    - [ ] Part 2
+  - [ ] 8
+    - [ ] Part 1
+    - [ ] Part 2
+  - [ ] 9
+    - [ ] Part 1
+    - [ ] Part 2
+  - [ ] 10
+    - [ ] Part 1
+    - [ ] Part 2
+  - [ ] 11
+    - [ ] Part 1
+    - [ ] Part 2
+  - [ ] 12
+    - [ ] Part 1
+    - [ ] Part 2
+  - [ ] 13
+    - [ ] Part 1
+    - [ ] Part 2
+  - [ ] 14
+    - [ ] Part 1
+    - [ ] Part 2
+  - [ ] 15
+    - [ ] Part 1
+    - [ ] Part 2
+  - [ ] 16
+    - [ ] Part 1
+    - [ ] Part 2
+  - [ ] 17
+    - [ ] Part 1
+    - [ ] Part 2
+  - [ ] 18
+    - [ ] Part 1
+    - [ ] Part 2
+  - [ ] 19
+    - [ ] Part 1
+    - [ ] Part 2
+  - [ ] 20
+    - [ ] Part 1
+    - [ ] Part 2
+  - [ ] 21
+    - [ ] Part 1
+    - [ ] Part 2
+  - [ ] 22
+    - [ ] Part 1
+    - [ ] Part 2
+  - [ ] 23
+    - [ ] Part 1
+    - [ ] Part 2
+  - [ ] 24
+    - [ ] Part 1
+    - [ ] Part 2
+  - [ ] 25
+    - [ ] Part 1
+    - [ ] Part 2
+- [ ] 2023
+  - [ ] 1
+    - [ ] Part 1
+    - [ ] Part 2
+  - [ ] 2
+    - [ ] Part 1
+    - [ ] Part 2
+  - [ ] 3
+    - [ ] Part 1
+    - [ ] Part 2
+  - [ ] 4
+    - [ ] Part 1
+    - [ ] Part 2
+  - [ ] 5
+    - [ ] Part 1
+    - [ ] Part 2
+  - [ ] 6
+    - [ ] Part 1
+    - [ ] Part 2
+  - [ ] 7
+    - [ ] Part 1
+    - [ ] Part 2
+  - [ ] 8
+    - [ ] Part 1
+    - [ ] Part 2
+  - [ ] 9
+    - [ ] Part 1
+    - [ ] Part 2
+  - [ ] 10
+    - [ ] Part 1
+    - [ ] Part 2
+  - [ ] 11
+    - [ ] Part 1
+    - [ ] Part 2
+  - [ ] 12
+    - [ ] Part 1
+    - [ ] Part 2
+  - [ ] 13
+    - [ ] Part 1
+    - [ ] Part 2
+  - [ ] 14
+    - [ ] Part 1
+    - [ ] Part 2
+  - [ ] 15
+    - [ ] Part 1
+    - [ ] Part 2
+  - [ ] 16
+    - [ ] Part 1
+    - [ ] Part 2
+  - [ ] 17
+    - [ ] Part 1
+    - [ ] Part 2
+  - [ ] 18
+    - [ ] Part 1
+    - [ ] Part 2
+  - [ ] 19
+    - [ ] Part 1
+    - [ ] Part 2
+  - [ ] 20
+    - [ ] Part 1
+    - [ ] Part 2
+  - [ ] 21
+    - [ ] Part 1
+    - [ ] Part 2
+  - [ ] 22
+    - [ ] Part 1
+    - [ ] Part 2
+  - [ ] 23
+    - [ ] Part 1
+    - [ ] Part 2
+  - [ ] 24
+    - [ ] Part 1
+    - [ ] Part 2
+  - [ ] 25
+    - [ ] Part 1
+    - [ ] Part 2
+- [ ] 2024
+  - [ ] 1
+    - [ ] Part 1
+    - [ ] Part 2
+  - [ ] 2
+    - [ ] Part 1
+    - [ ] Part 2
+  - [ ] 3
+    - [ ] Part 1
+    - [ ] Part 2
+  - [ ] 4
+    - [ ] Part 1
+    - [ ] Part 2
+  - [ ] 5
+    - [ ] Part 1
+    - [ ] Part 2
+  - [ ] 6
+    - [ ] Part 1
+    - [ ] Part 2
+  - [ ] 7
+    - [ ] Part 1
+    - [ ] Part 2
+  - [ ] 8
+    - [ ] Part 1
+    - [ ] Part 2
+  - [ ] 9
+    - [ ] Part 1
+    - [ ] Part 2
+  - [ ] 10
+    - [ ] Part 1
+    - [ ] Part 2
+  - [ ] 11
+    - [ ] Part 1
+    - [ ] Part 2
+  - [ ] 12
+    - [ ] Part 1
+    - [ ] Part 2
+  - [ ] 13
+    - [ ] Part 1
+    - [ ] Part 2
+  - [ ] 14
+    - [ ] Part 1
+    - [ ] Part 2
+  - [ ] 15
+    - [ ] Part 1
+    - [ ] Part 2
+  - [ ] 16
+    - [ ] Part 1
+    - [ ] Part 2
+  - [ ] 17
+    - [ ] Part 1
+    - [ ] Part 2
+  - [ ] 18
+    - [ ] Part 1
+    - [ ] Part 2
+  - [ ] 19
+    - [ ] Part 1
+    - [ ] Part 2
+  - [ ] 20
+    - [ ] Part 1
+    - [ ] Part 2
+  - [ ] 21
+    - [ ] Part 1
+    - [ ] Part 2
+  - [ ] 22
+    - [ ] Part 1
+    - [ ] Part 2
+  - [ ] 23
+    - [ ] Part 1
+    - [ ] Part 2
+  - [ ] 24
+    - [ ] Part 1
+    - [ ] Part 2
+  - [ ] 25
+    - [ ] Part 1
+    - [ ] Part 2
+- [ ] 2025
+  - [ ] 1
+    - [ ] Part 1
+    - [ ] Part 2
+  - [ ] 2
+    - [ ] Part 1
+    - [ ] Part 2
+  - [ ] 3
+    - [ ] Part 1
+    - [ ] Part 2
+  - [ ] 4
+    - [ ] Part 1
+    - [ ] Part 2
+  - [ ] 5
+    - [ ] Part 1
+    - [ ] Part 2
+  - [ ] 6
+    - [ ] Part 1
+    - [ ] Part 2
+  - [ ] 7
+    - [ ] Part 1
+    - [ ] Part 2
+  - [ ] 8
+    - [ ] Part 1
+    - [ ] Part 2
+  - [ ] 9
+    - [ ] Part 1
+    - [ ] Part 2
+  - [ ] 10
+    - [ ] Part 1
+    - [ ] Part 2
+  - [ ] 11
+    - [ ] Part 1
+    - [ ] Part 2
+  - [ ] 12
+    - [ ] Part 1
+    - [ ] Part 2
+- [ ] 2026
+  - [ ] 1
+    - [ ] Part 1
+    - [ ] Part 2
+  - [ ] 2
+    - [ ] Part 1
+    - [ ] Part 2
+  - [ ] 3
+    - [ ] Part 1
+    - [ ] Part 2
+  - [ ] 4
+    - [ ] Part 1
+    - [ ] Part 2
+  - [ ] 5
+    - [ ] Part 1
+    - [ ] Part 2
+  - [ ] 6
+    - [ ] Part 1
+    - [ ] Part 2
+  - [ ] 7
+    - [ ] Part 1
+    - [ ] Part 2
+  - [ ] 8
+    - [ ] Part 1
+    - [ ] Part 2
+  - [ ] 9
+    - [ ] Part 1
+    - [ ] Part 2
+  - [ ] 10
+    - [ ] Part 1
+    - [ ] Part 2
+  - [ ] 11
+    - [ ] Part 1
+    - [ ] Part 2
+  - [ ] 12
+    - [ ] Part 1
+    - [ ] Part 2
